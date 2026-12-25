@@ -1,0 +1,54 @@
+{
+  "N": 1000,
+  "K": 150,
+  "seeds": 10000,
+  "last_over_p90": {
+    "min": 1.1241414832096492,
+    "median": 1.236627953943204,
+    "max": 1.441079184208042
+  },
+  "rows": [
+    {
+      "slack": 0.0,
+      "deadline_ms": 223.64651829400833,
+      "straddle_per_reveal": 1.0,
+      "diverge_per_slot": 1.0,
+      "slots_between_divergences": 1.0
+    },
+    {
+      "slack": 0.25,
+      "deadline_ms": 279.5581478675104,
+      "straddle_per_reveal": 0.3628,
+      "diverge_per_slot": 1.0,
+      "slots_between_divergences": 1.0
+    },
+    {
+      "slack": 0.4,
+      "deadline_ms": 313.10512561161164,
+      "straddle_per_reveal": 0.0004,
+      "diverge_per_slot": 0.05824677053685601,
+      "slots_between_divergences": 17.168333811180894
+    },
+    {
+      "slack": 0.5,
+      "deadline_ms": 335.4697774410125,
+      "straddle_per_reveal": 0.0,
+      "diverge_per_slot": 0.0,
+      "slots_between_divergences": Infinity
+    },
+    {
+      "slack": 1.0,
+      "deadline_ms": 447.29303658801666,
+      "straddle_per_reveal": 0.0,
+      "diverge_per_slot": 0.0,
+      "slots_between_divergences": Infinity
+    },
+    {
+      "slack": 2.0,
+      "deadline_ms": 670.939554882025,
+      "straddle_per_reveal": 0.0,
+      "diverge_per_slot": 0.0,
+      "slots_between_divergences": Infinity
+    }
+  ]
+}

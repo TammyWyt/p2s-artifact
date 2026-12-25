@@ -1,0 +1,63 @@
+{
+ "N": 1000,
+ "f": 333,
+ "K": 150,
+ "nets": 20,
+ "slots_per_net": 50,
+ "rows": [
+  {
+   "setting": "c_half|q=0.5|Delta=10000",
+   "slots": 1000,
+   "cert_fail": 1.0,
+   "cert_ci95": [
+    0.9961731014136096,
+    1
+   ]
+  },
+  {
+   "setting": "c_half|q=0.5|Delta=12000",
+   "slots": 1000,
+   "cert_fail": 1.0,
+   "cert_ci95": [
+    0.9961731014136096,
+    1
+   ]
+  },
+  {
+   "setting": "c_half|q=0.5|Delta=6000",
+   "slots": 1000,
+   "cert_fail": 0.8,
+   "cert_ci95": [
+    0.7740805389094015,
+    0.8236233219387643
+   ]
+  },
+  {
+   "setting": "c_half|q=0.5|Delta=7000",
+   "slots": 1000,
+   "cert_fail": 0.8,
+   "cert_ci95": [
+    0.7740805389094015,
+    0.8236233219387643
+   ]
+  },
+  {
+   "setting": "c_half|q=0.5|Delta=8000",
+   "slots": 1000,
+   "cert_fail": 1.0,
+   "cert_ci95": [
+    0.9961731014136096,
+    1
+   ]
+  },
+  {
+   "setting": "c_half|q=0.5|Delta=9000",
+   "slots": 1000,
+   "cert_fail": 1.0,
+   "cert_ci95": [
+    0.9961731014136096,
+    1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/simulation_*.json
+data/revert_receipts_cache.json
+data/experiments/_*/
+experiments/*/cache/
+real/.env.local
+real/**/t8n_*
+real/sim13/out/
+real/sim13/cache/

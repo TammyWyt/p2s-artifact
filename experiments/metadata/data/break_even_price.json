@@ -1,0 +1,72 @@
+{
+ "grid_step_gwei": 0.05,
+ "leg_gas": 200000,
+ "windows": {
+  "2023": {
+   "blocks": 201,
+   "median_base_fee_gwei": 44.69600538,
+   "attackers": {
+    "one_size": {
+     "break_even": {
+      "p_gwei": 7.05,
+      "net": -0.0032505079922499416,
+      "prev": {
+       "p_gwei": 7.0,
+       "net": 0.002149492007750231
+      }
+     },
+     "net_at_zero": 0.7904672374880397
+    },
+    "four_sizes": {
+     "break_even": {
+      "p_gwei": 4.7,
+      "net": -0.005345983630848374,
+      "prev": {
+       "p_gwei": 4.65,
+       "net": 0.004034016369151461
+      }
+     },
+     "net_at_zero": 0.8842280646063898
+    }
+   },
+   "max_break_even_gwei": 7.05,
+   "floor_needed_at_phi_0.2_gwei": 35.25,
+   "swap_reservation_eth": 0.0010575,
+   "swap_base_fee_eth": 0.006704400807000001,
+   "swap_ratio": 0.15773221656078115
+  },
+  "2026": {
+   "blocks": 200,
+   "median_base_fee_gwei": 0.2104374445,
+   "attackers": {
+    "one_size": {
+     "break_even": {
+      "p_gwei": 8.8,
+      "net": -0.0024058746881450285,
+      "prev": {
+       "p_gwei": 8.75,
+       "net": 0.0022541253118551303
+      }
+     },
+     "net_at_zero": 0.8278639756348034
+    },
+    "four_sizes": {
+     "break_even": {
+      "p_gwei": 3.7,
+      "net": -0.002938295559094351,
+      "prev": {
+       "p_gwei": 3.65,
+       "net": 0.008177735246960272
+      }
+     },
+     "net_at_zero": 0.8800563871078804
+    }
+   },
+   "max_break_even_gwei": 8.8,
+   "floor_needed_at_phi_0.2_gwei": 44.0,
+   "swap_reservation_eth": 0.00132,
+   "swap_base_fee_eth": 3.1565616675e-05,
+   "swap_ratio": 41.817652846473344
+  }
+ }
+}

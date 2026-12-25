@@ -1,0 +1,372 @@
+{
+ "N": 1000,
+ "f": 333,
+ "K": 150,
+ "nets": 20,
+ "slots_per_net": 50,
+ "rows": [
+  {
+   "setting": "half|missed|Delta=12000",
+   "slots": 1000,
+   "cert_fail": 0.001,
+   "cert_ci95": [
+    0.0001765418290572716,
+    0.00564270296016047
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|missed|Delta=16000",
+   "slots": 1000,
+   "cert_fail": 0.005,
+   "cert_ci95": [
+    0.00213750399576525,
+    0.011651125604761366
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|missed|Delta=20000",
+   "slots": 1000,
+   "cert_fail": 1.0,
+   "cert_ci95": [
+    0.9961731014136096,
+    1
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|missed|Delta=4000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|missed|Delta=6000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|missed|Delta=8000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|normal|Delta=12000",
+   "slots": 1000,
+   "cert_fail": 1.0,
+   "cert_ci95": [
+    0.9961731014136096,
+    1
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|normal|Delta=16000",
+   "slots": 1000,
+   "cert_fail": 1.0,
+   "cert_ci95": [
+    0.9961731014136096,
+    1
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|normal|Delta=20000",
+   "slots": 1000,
+   "cert_fail": 1.0,
+   "cert_ci95": [
+    0.9961731014136096,
+    1
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|normal|Delta=4000",
+   "slots": 1000,
+   "cert_fail": 0.002,
+   "cert_ci95": [
+    0.000548632102457155,
+    0.007262958889587807
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|normal|Delta=6000",
+   "slots": 1000,
+   "cert_fail": 0.003,
+   "cert_ci95": [
+    0.0010207654054443251,
+    0.008783171789427854
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "half|normal|Delta=8000",
+   "slots": 1000,
+   "cert_fail": 1.0,
+   "cert_ci95": [
+    0.9961731014136096,
+    1
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "offline|o=0.0",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 127.592
+  },
+  {
+   "setting": "offline|o=0.1",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 119.403
+  },
+  {
+   "setting": "offline|o=0.2",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 103.708
+  },
+  {
+   "setting": "offline|o=0.33",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 39.939
+  },
+  {
+   "setting": "offline|o=0.5",
+   "slots": 1000,
+   "cert_fail": 0.003,
+   "cert_ci95": [
+    0.0010207654054443251,
+    0.008783171789427854
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.041
+  },
+  {
+   "setting": "offline|o=0.6",
+   "slots": 1000,
+   "cert_fail": 0.003,
+   "cert_ci95": [
+    0.0010207654054443251,
+    0.008783171789427854
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|ASIA|Delta=1000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|ASIA|Delta=2000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|ASIA|Delta=300",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|ASIA|Delta=4000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|ASIA|Delta=6000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|EU|Delta=1000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|EU|Delta=2000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|EU|Delta=300",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|EU|Delta=4000",
+   "slots": 1000,
+   "cert_fail": 0.001,
+   "cert_ci95": [
+    0.0001765418290572716,
+    0.00564270296016047
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|EU|Delta=6000",
+   "slots": 1000,
+   "cert_fail": 0.006,
+   "cert_ci95": [
+    0.0027526315709082323,
+    0.013028344232445607
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|NA_E|Delta=1000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|NA_E|Delta=2000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|NA_E|Delta=300",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|NA_E|Delta=4000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  },
+  {
+   "setting": "region|NA_E|Delta=6000",
+   "slots": 1000,
+   "cert_fail": 0.0,
+   "cert_ci95": [
+    0,
+    0.003826898586390522
+   ],
+   "timely_dropped_slots": 0,
+   "timely_reveals_per_slot": 0.0
+  }
+ ]
+}

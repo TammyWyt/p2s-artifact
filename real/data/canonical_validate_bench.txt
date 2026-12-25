@@ -1,0 +1,40 @@
+# go test ./canonical -run xxx -bench . -benchtime 20x -count 5   (2026-12-22, go1.26.3)
+# K = 150 positions, N = 1000 seats (f+1 = 334), all positions set; one goroutine
+goos: darwin
+goarch: arm64
+cpu: Apple M4
+BenchmarkValidateFPlus1-10    	      20	  11403842 ns/op
+BenchmarkValidateFPlus1-10    	      20	  12162546 ns/op
+BenchmarkValidateFPlus1-10    	      20	  12088112 ns/op
+BenchmarkValidateFPlus1-10    	      20	  10500115 ns/op
+BenchmarkValidateFPlus1-10    	      20	  10596056 ns/op
+BenchmarkValidateN-10         	      20	  27778333 ns/op
+BenchmarkValidateN-10         	      20	  27816198 ns/op
+BenchmarkValidateN-10         	      20	  29655562 ns/op
+BenchmarkValidateN-10         	      20	  27817794 ns/op
+BenchmarkValidateN-10         	      20	  27879877 ns/op
+BenchmarkVerifyOpening-10     	      20	     16704 ns/op
+BenchmarkVerifyOpening-10     	      20	     16673 ns/op
+BenchmarkVerifyOpening-10     	      20	     16756 ns/op
+BenchmarkVerifyOpening-10     	      20	     20106 ns/op
+BenchmarkVerifyOpening-10     	      20	     16690 ns/op
+BenchmarkSignReport-10        	      20	     23473 ns/op
+BenchmarkSignReport-10        	      20	     22938 ns/op
+BenchmarkSignReport-10        	      20	     22404 ns/op
+BenchmarkSignReport-10        	      20	     22288 ns/op
+BenchmarkSignReport-10        	      20	     23488 ns/op
+BenchmarkAddNReports-10       	      20	  17366717 ns/op
+BenchmarkAddNReports-10       	      20	  17581058 ns/op
+BenchmarkAddNReports-10       	      20	  18900779 ns/op
+BenchmarkAddNReports-10       	      20	  17418402 ns/op
+BenchmarkAddNReports-10       	      20	  17912990 ns/op
+BenchmarkBacked-10            	      20	    105454 ns/op
+BenchmarkBacked-10            	      20	    104710 ns/op
+BenchmarkBacked-10            	      20	    104377 ns/op
+BenchmarkBacked-10            	      20	    105833 ns/op
+BenchmarkBacked-10            	      20	    109777 ns/op
+BenchmarkDeclare-10           	      20	   6219710 ns/op
+BenchmarkDeclare-10           	      20	   6021394 ns/op
+BenchmarkDeclare-10           	      20	   5965835 ns/op
+BenchmarkDeclare-10           	      20	   6064631 ns/op
+BenchmarkDeclare-10           	      20	   7381288 ns/op

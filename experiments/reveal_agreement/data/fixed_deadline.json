@@ -1,0 +1,59 @@
+{
+ "N": 1000,
+ "f": 333,
+ "nets": 20,
+ "rows": {
+  "1.4": {
+   "reveals": 20000,
+   "mean_deadline_s": 0.31319932871554285,
+   "straddle": 3008,
+   "straddle_share": 0.1504,
+   "straddle_ci95": [
+    0.14551297378975778,
+    0.15542130275440363
+   ],
+   "late_median": 3.0,
+   "late_max": 80,
+   "forfeit": 0
+  },
+  "1.5": {
+   "reveals": 20000,
+   "mean_deadline_s": 0.33557070933808153,
+   "straddle": 370,
+   "straddle_share": 0.0185,
+   "straddle_ci95": [
+    0.016722810689660587,
+    0.020462126827541106
+   ],
+   "late_median": 1.0,
+   "late_max": 33,
+   "forfeit": 0
+  },
+  "2.0": {
+   "reveals": 20000,
+   "mean_deadline_s": 0.4474276124507754,
+   "straddle": 0,
+   "straddle_share": 0.0,
+   "straddle_ci95": [
+    0,
+    0.00019204311235897808
+   ],
+   "late_median": 0.0,
+   "late_max": 0,
+   "forfeit": 0
+  },
+  "3.0": {
+   "reveals": 20000,
+   "mean_deadline_s": 0.6711414186761631,
+   "straddle": 0,
+   "straddle_share": 0.0,
+   "straddle_ci95": [
+    0,
+    0.00019204311235897808
+   ],
+   "late_median": 0.0,
+   "late_max": 0,
+   "forfeit": 0
+  }
+ }
+}

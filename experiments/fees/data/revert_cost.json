@@ -1,0 +1,66 @@
+{
+ "phi": 0.2,
+ "g_floor_gwei": 2.0,
+ "windows": {
+  "2026": {
+   "blocks": 1000,
+   "block_range": [
+    25245959,
+    25246958
+   ],
+   "eth_price_usd": 1754.9,
+   "dex_txs": 11585,
+   "dex_reverted": 1337,
+   "dex_revert_rate": 0.11540785498489425,
+   "median_base_fee_gwei": 0.223835102,
+   "median_utilization": 0.4482717162608957,
+   "share_floor_binding": 1.0,
+   "share_pays_more": 0.9992520568436799,
+   "share_utilization_below_phi": 0.18922961854899029,
+   "extra_eth": {
+    "median_all": 7.749215924243701e-05,
+    "p90_all": 0.00039350167511598404,
+    "max": 0.002936521509383086,
+    "median_of_payers": 7.749215924243701e-05
+   },
+   "extra_usd": {
+    "p90_all": 0.6905560896610404,
+    "max": 5.1533015968163784
+   },
+   "extra_over_today": {
+    "median_all": 2.5086852794919148,
+    "p90_all": 30.63283796432094
+   }
+  },
+  "2022": {
+   "blocks": 995,
+   "block_range": [
+    14699001,
+    14700000
+   ],
+   "eth_price_usd": 1658.65,
+   "dex_txs": 11455,
+   "dex_reverted": 1031,
+   "dex_revert_rate": 0.09000436490615452,
+   "median_base_fee_gwei": 92.984844283,
+   "median_utilization": 0.18951600822132872,
+   "share_floor_binding": 0.0,
+   "share_pays_more": 0.501454898157129,
+   "share_utilization_below_phi": 0.501454898157129,
+   "extra_eth": {
+    "median_all": 0.0001679453764071694,
+    "p90_all": 0.00864350705702027,
+    "max": 0.10703190361454201,
+    "median_of_payers": 0.005823207556007941
+   },
+   "extra_usd": {
+    "p90_all": 14.336552980126672,
+    "max": 177.52846693026012
+   },
+   "extra_over_today": {
+    "median_all": 0.015625492472187894,
+    "p90_all": 2.22424674778582
+   }
+  }
+ }
+}
