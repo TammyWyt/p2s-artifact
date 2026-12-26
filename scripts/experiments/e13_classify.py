@@ -14,7 +14,7 @@ Features are prequential: state is updated only after a block closes, so a block
 only earlier blocks. Split per window by block order: train 60% / validation 20% / test 20%.
 Models are tuned and calibrated on validation and scored once on test. CIs: block bootstrap.
 
-Usage: e13_classify.py WINDOW [--hist-blocks H] [--tag TAG]"""
+Usage: e13_classify.py WINDOW [--hist-blocks H] [--tag TAG] [--tier R | --hide-gas]"""
 import argparse, bisect, collections as C, glob, json, math, os, sys
 import numpy as np
 import lightgbm as lgb
@@ -31,9 +31,13 @@ RNG = np.random.default_rng(13)
 
 
 TIER = None          # set by --tier R: every declared gas limit is rounded UP to 21000 * R^k
+HIDE_GAS = False     # set by --hide-gas: every declared gas limit reads as 1M, as under EIP-8209's
+                     # fixed COMMIT_GAS_RESERVATION; executed gas of past transactions stays public
 
 
 def tier(g):
+    if HIDE_GAS:
+        return 1_000_000
     if not TIER:
         return g
     k = math.ceil(math.log(max(g, 21000) / 21000, TIER) - 1e-9)
@@ -287,9 +291,11 @@ def main():
     ap.add_argument('--hist-blocks', type=int, default=21600)
     ap.add_argument('--tag', default='')
     ap.add_argument('--tier', type=float, default=0)
+    ap.add_argument('--hide-gas', action='store_true')
     A = ap.parse_args()
-    global TIER
+    global TIER, HIDE_GAS
     TIER = A.tier or None
+    HIDE_GAS = A.hide_gas
     blocks, T1, T2 = build(A.win, A.hist_blocks)
     ns = [d['n'] for d in blocks]
     c1, c2 = ns[int(len(ns) * .6)], ns[int(len(ns) * .8)]

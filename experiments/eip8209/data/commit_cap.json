@@ -1,0 +1,34 @@
+{
+ "2023": {
+  "blocks": 1005,
+  "first": 18748996,
+  "last": 18750000,
+  "gas_limit": [
+   29970705,
+   30000000
+  ],
+  "mean_txs": 164.1,
+  "cap": [
+   29,
+   30
+  ],
+  "max_protected_share": 0.1823,
+  "blocks_over_cap": 1001
+ },
+ "2026": {
+  "blocks": 1000,
+  "first": 25245959,
+  "last": 25246958,
+  "gas_limit": [
+   59824338,
+   60058592
+  ],
+  "mean_txs": 227.6,
+  "cap": [
+   59,
+   60
+  ],
+  "max_protected_share": 0.2611,
+  "blocks_over_cap": 990
+ }
+}
